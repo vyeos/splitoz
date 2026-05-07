@@ -1,8 +1,14 @@
-mod home;
-pub use home::Home;
+mod menubar;
+pub use menubar::Menubar;
 
-mod blog;
-pub use blog::Blog;
+mod activity;
+pub use activity::Activity;
 
-mod navbar;
-pub use navbar::Navbar;
+mod friends;
+pub use friends::Friends;
+
+mod groups;
+pub use groups::Groups;
+
+mod profile;
+pub use profile::Profile;
