@@ -3,6 +3,7 @@ use views::{Activity, Friends, Groups, Menubar, Profile};
 
 mod components;
 mod views;
+mod types;
 
 #[derive(Debug, Clone, Routable, PartialEq)]
 enum Route {
