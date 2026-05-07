@@ -1,7 +1,7 @@
 use dioxus::prelude::*;
 use views::{Activity, Friends, Groups, Menubar, Profile};
 
-// mod components;
+mod components;
 mod views;
 
 #[derive(Debug, Clone, Routable, PartialEq)]
