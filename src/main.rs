@@ -1,3 +1,6 @@
+#[macro_use]
+extern crate diesel;
+
 use dioxus::prelude::*;
 use views::{Activity, Friends, Groups, Menubar, Profile};
 
