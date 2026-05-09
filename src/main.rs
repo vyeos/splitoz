@@ -1,9 +1,12 @@
 use dioxus::prelude::*;
 use views::{Activity, Friends, Groups, Menubar, Profile};
 
+mod db;
+mod models;
+mod schema;
+
 mod components;
 mod views;
-mod types;
 
 #[derive(Debug, Clone, Routable, PartialEq)]
 enum Route {

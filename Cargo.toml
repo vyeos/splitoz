@@ -8,6 +8,9 @@ edition = "2021"
 
 [dependencies]
 dioxus = { version = "0.7.1", features = ["router", "fullstack"] }
+diesel = { version = "2.2.0", features = ["postgres", "chrono"] }
+dotenvy = "0.15.7"
+chrono = "0.4.44"
 
 [features]
 default = ["mobile"]
